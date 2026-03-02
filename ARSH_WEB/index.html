@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BlueBolt Gear | Sports Equipment Blog & Promotions</title>
+    <meta
+      name="description"
+      content="A sports equipment blog with new promotions, product catalogue, and upcoming drops. Blue and yellow aesthetics with strong CTAs to purchase."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <div class="brand" aria-label="BlueBolt Gear">
+            <span class="brand__mark" aria-hidden="true">BB</span>
+            <span class="brand__name">BlueBolt Gear</span>
+          </div>
+
+          <nav class="nav" aria-label="Primary navigation">
+            <a class="nav__link" href="#catalogue">Catalogue</a>
+            <a class="nav__link" href="#upcoming">Upcoming</a>
+            <a class="nav__link" href="#about">About Us</a>
+            <a class="nav__link nav__link--cta" href="#signup">Sign Up</a>
+          </nav>
+
+          <form class="search" role="search" aria-label="Search products and posts">
+            <label class="sr-only" for="q">Search</label>
+            <input
+              id="q"
+              name="q"
+              class="search__input"
+              type="search"
+              placeholder="Search gear, brands, tips…"
+              autocomplete="off"
+            />
+            <button class="search__btn" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="ticker" aria-label="New promotions">
+        <div class="ticker__fade ticker__fade--left" aria-hidden="true"></div>
+        <div class="ticker__fade ticker__fade--right" aria-hidden="true"></div>
+
+        <div class="ticker__track" role="marquee" aria-live="polite">
+          <span class="ticker__item"
+            ><strong>New Promotion:</strong> 20% off training essentials — today only.</span
+          >
+          <span class="ticker__dot" aria-hidden="true">•</span>
+          <span class="ticker__item"
+            ><strong>Free shipping</strong> on orders over $75 — limited time.</span
+          >
+          <span class="ticker__dot" aria-hidden="true">•</span>
+          <span class="ticker__item"
+            ><strong>Upcoming Drop:</strong> ProGrip Gloves arrive Friday 10AM.</span
+          >
+          <span class="ticker__dot" aria-hidden="true">•</span>
+          <span class="ticker__item"
+            ><strong>Bundle Deal:</strong> Buy 2 balls, get 1 pump free.</span
+          >
+          <span class="ticker__spacer" aria-hidden="true"></span>
+          <span class="ticker__item"
+            ><strong>New Promotion:</strong> 20% off training essentials — today only.</span
+          >
+          <span class="ticker__dot" aria-hidden="true">•</span>
+          <span class="ticker__item"
+            ><strong>Free shipping</strong> on orders over $75 — limited time.</span
+          >
+          <span class="ticker__dot" aria-hidden="true">•</span>
+          <span class="ticker__item"
+            ><strong>Upcoming Drop:</strong> ProGrip Gloves arrive Friday 10AM.</span
+          >
+          <span class="ticker__dot" aria-hidden="true">•</span>
+          <span class="ticker__item"
+            ><strong>Bundle Deal:</strong> Buy 2 balls, get 1 pump free.</span
+          >
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Featured promotion">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow">Sports Equipment Blog</p>
+            <h1 class="hero__title">
+              Gear up smarter with <span class="accent">blue &amp; yellow</span> energy.
+            </h1>
+            <p class="hero__lead">
+              Weekly reviews, training tips, and equipment picks—plus scrolling promos and launch alerts
+              so you never miss a deal.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#catalogue">Shop the Catalogue</a>
+              <a class="btn btn--ghost" href="#featured">Read Latest Posts</a>
+            </div>
+
+            <div class="hero__trust">
+              <div class="pill">
+                <span class="pill__icon" aria-hidden="true">✓</span>
+                <span>Fast picks for every sport</span>
+              </div>
+              <div class="pill">
+                <span class="pill__icon" aria-hidden="true">★</span>
+                <span>Member-only promos</span>
+              </div>
+              <div class="pill">
+                <span class="pill__icon" aria-hidden="true">⚡</span>
+                <span>Drop alerts &amp; restocks</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__banner" aria-label="Promotion banner">
+            <div class="banner">
+              <div class="banner__tag">New Season Sale</div>
+              <h2 class="banner__title">Up to 30% off</h2>
+              <p class="banner__text">
+                Upgrade your kit with fresh releases in football, basketball, training, and outdoor gear.
+              </p>
+              <div class="banner__actions">
+                <a class="btn btn--secondary" href="#catalogue">Browse Deals</a>
+                <a class="btn btn--link" href="#upcoming">See Upcoming Drops</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalogue" class="section">
+        <div class="container">
+          <header class="section__head">
+            <h2 class="section__title">Catalogue</h2>
+            <p class="section__subtitle">
+              Popular sports equipment with strong CTAs—made to convert, built to perform.
+            </p>
+          </header>
+
+          <div class="grid cards">
+            <article class="card">
+              <div class="card__media media media--ball" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Match-Ready Football</h3>
+                <p class="card__meta">Promo: <strong>15% off</strong> + free pump</p>
+                <p class="card__text">Durable grip, true flight, and all-weather panels.</p>
+                <div class="card__actions">
+                  <a class="btn btn--primary btn--sm" href="#signup">Buy Now</a>
+                  <a class="btn btn--ghost btn--sm" href="#featured">Read Review</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media media media--racket" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Carbon Tennis Racket</h3>
+                <p class="card__meta">Promo: <strong>Buy 1, get strings</strong></p>
+                <p class="card__text">Lightweight control with a power-friendly sweet spot.</p>
+                <div class="card__actions">
+                  <a class="btn btn--primary btn--sm" href="#signup">Purchase</a>
+                  <a class="btn btn--ghost btn--sm" href="#featured">Why We Like It</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media media media--shoes" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Sprint Training Shoes</h3>
+                <p class="card__meta">Promo: <strong>20% off</strong> this week</p>
+                <p class="card__text">Responsive cushioning + stable heel lock for quick cuts.</p>
+                <div class="card__actions">
+                  <a class="btn btn--primary btn--sm" href="#signup">Get Yours</a>
+                  <a class="btn btn--ghost btn--sm" href="#featured">Fit Guide</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media media media--gloves" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">ProGrip Gloves</h3>
+                <p class="card__meta">Promo: <strong>Drop incoming</strong></p>
+                <p class="card__text">Tacky palms and breathable mesh—built for control.</p>
+                <div class="card__actions">
+                  <a class="btn btn--primary btn--sm" href="#upcoming">Reserve Spot</a>
+                  <a class="btn btn--ghost btn--sm" href="#featured">Preview Post</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media media media--weights" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Home Weight Set</h3>
+                <p class="card__meta">Promo: <strong>Bundle &amp; save</strong></p>
+                <p class="card__text">Adjustable plates with a compact rack for small spaces.</p>
+                <div class="card__actions">
+                  <a class="btn btn--primary btn--sm" href="#signup">Shop Bundle</a>
+                  <a class="btn btn--ghost btn--sm" href="#featured">Setup Tips</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media media media--outdoor" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Outdoor Hydration Pack</h3>
+                <p class="card__meta">Promo: <strong>Free bottle</strong> with signup</p>
+                <p class="card__text">All-day comfort, quick-fill bladder, and secure pockets.</p>
+                <div class="card__actions">
+                  <a class="btn btn--primary btn--sm" href="#signup">Claim Offer</a>
+                  <a class="btn btn--ghost btn--sm" href="#featured">Trail Checklist</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="promo-band" aria-label="Mid-page promotion banner">
+        <div class="container promo-band__inner">
+          <div class="promo-band__copy">
+            <h2 class="promo-band__title">Limited-time promotion</h2>
+            <p class="promo-band__text">
+              Join the newsletter and unlock <strong>member-only blue-tag deals</strong> every week.
+            </p>
+          </div>
+          <div class="promo-band__actions">
+            <a class="btn btn--secondary" href="#signup">Unlock Deals</a>
+            <a class="btn btn--ghost" href="#catalogue">Shop Best Sellers</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured" class="section section--alt" aria-label="Latest blog posts">
+        <div class="container">
+          <header class="section__head">
+            <h2 class="section__title">Latest Reads</h2>
+            <p class="section__subtitle">
+              Blog-style posts focused on sports equipment—reviews, comparisons, and buying guides.
+            </p>
+          </header>
+
+          <div class="grid posts">
+            <article class="post">
+              <div class="post__meta">
+                <span class="badge badge--new">New</span>
+                <span class="post__kicker">Buying Guide</span>
+              </div>
+              <h3 class="post__title">How to pick the right training shoes for your sport</h3>
+              <p class="post__text">
+                Cushioning vs stability, toe-box fit, and traction patterns—learn the quick checks that
+                prevent regrets.
+              </p>
+              <div class="post__actions">
+                <a class="btn btn--ghost btn--sm" href="#catalogue">Shop Shoes</a>
+                <a class="btn btn--link" href="#signup">Get Weekly Picks</a>
+              </div>
+            </article>
+
+            <article class="post">
+              <div class="post__meta">
+                <span class="badge">Hot</span>
+                <span class="post__kicker">Review</span>
+              </div>
+              <h3 class="post__title">Match-ready balls: what “true flight” actually means</h3>
+              <p class="post__text">
+                Panel design, bladder types, and grip textures—our checklist for choosing a ball that stays
+                consistent.
+              </p>
+              <div class="post__actions">
+                <a class="btn btn--primary btn--sm" href="#catalogue">Buy a Football</a>
+                <a class="btn btn--ghost btn--sm" href="#signup">Get Promo Alerts</a>
+              </div>
+            </article>
+
+            <article class="post">
+              <div class="post__meta">
+                <span class="badge">Pro</span>
+                <span class="post__kicker">Comparison</span>
+              </div>
+              <h3 class="post__title">Home weights: adjustable sets vs fixed dumbbells</h3>
+              <p class="post__text">
+                Space, speed of changes, durability—see which setup fits your room and routine.
+              </p>
+              <div class="post__actions">
+                <a class="btn btn--primary btn--sm" href="#catalogue">Shop Weights</a>
+                <a class="btn btn--ghost btn--sm" href="#signup">Save on Bundles</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="upcoming" class="section" aria-label="Upcoming releases and events">
+        <div class="container">
+          <header class="section__head">
+            <h2 class="section__title">Upcoming</h2>
+            <p class="section__subtitle">
+              New releases, restocks, and event promos—so your readers can plan their next purchase.
+            </p>
+          </header>
+
+          <div class="grid upcoming">
+            <article class="upcard">
+              <div class="upcard__date">
+                <span class="upcard__day">Fri</span>
+                <span class="upcard__num">10</span>
+              </div>
+              <div class="upcard__body">
+                <h3 class="upcard__title">ProGrip Gloves Drop</h3>
+                <p class="upcard__text">Limited quantities. Early access for subscribers.</p>
+                <a class="btn btn--secondary btn--sm" href="#signup">Get Early Access</a>
+              </div>
+            </article>
+
+            <article class="upcard">
+              <div class="upcard__date">
+                <span class="upcard__day">Mon</span>
+                <span class="upcard__num">13</span>
+              </div>
+              <div class="upcard__body">
+                <h3 class="upcard__title">Outdoor Week Promo</h3>
+                <p class="upcard__text">Hydration packs, headlamps, and trail essentials.</p>
+                <a class="btn btn--primary btn--sm" href="#catalogue">Shop Outdoor Gear</a>
+              </div>
+            </article>
+
+            <article class="upcard">
+              <div class="upcard__date">
+                <span class="upcard__day">Thu</span>
+                <span class="upcard__num">16</span>
+              </div>
+              <div class="upcard__body">
+                <h3 class="upcard__title">Racket Stringing Bundle</h3>
+                <p class="upcard__text">Buy a racket and get premium strings installed.</p>
+                <a class="btn btn--primary btn--sm" href="#catalogue">Claim Bundle</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section--alt" aria-label="About us">
+        <div class="container about">
+          <div class="about__copy">
+            <h2 class="section__title">About Us</h2>
+            <p class="about__lead">
+              We’re a sports equipment blog built for readers who love performance gear and clean deals.
+              Our picks focus on comfort, durability, and value—so buying feels confident.
+            </p>
+            <ul class="about__list">
+              <li><strong>Equipment-first:</strong> reviews and comparisons that help you choose.</li>
+              <li><strong>Promo-first:</strong> banners and alerts for new offers.</li>
+              <li><strong>Reader-first:</strong> simple navigation + clear CTAs.</li>
+            </ul>
+            <div class="about__actions">
+              <a class="btn btn--secondary" href="#catalogue">Explore the Catalogue</a>
+              <a class="btn btn--ghost" href="#signup">Join the Community</a>
+            </div>
+          </div>
+
+          <div class="about__panel" aria-label="Stats">
+            <div class="stat">
+              <div class="stat__num">50+</div>
+              <div class="stat__label">Gear picks</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">Weekly</div>
+              <div class="stat__label">Promos</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">Fast</div>
+              <div class="stat__label">Buying guides</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="signup" class="section" aria-label="Sign up">
+        <div class="container signup">
+          <div class="signup__card">
+            <div class="signup__copy">
+              <h2 class="section__title">Sign Up for Drop Alerts</h2>
+              <p class="section__subtitle">
+                Get new promotions, restocks, and “best gear this week” picks delivered to your inbox.
+              </p>
+            </div>
+
+            <form class="form" action="#" method="get">
+              <div class="form__row">
+                <label class="sr-only" for="email">Email</label>
+                <input
+                  class="form__input"
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                />
+                <button class="btn btn--primary" type="submit">Join &amp; Get Offers</button>
+              </div>
+              <p class="form__hint">
+                No spam. Just equipment picks and promo highlights. Unsubscribe anytime.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" aria-label="Footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <div class="brand brand--footer">
+            <span class="brand__mark" aria-hidden="true">BB</span>
+            <span class="brand__name">BlueBolt Gear</span>
+          </div>
+          <p class="footer__text">
+            Sports equipment blog layout built with HTML &amp; CSS. Swap in your real products, photos, and
+            links.
+          </p>
+        </div>
+
+        <div class="footer__links" aria-label="Footer links">
+          <a href="#catalogue">Catalogue</a>
+          <a href="#upcoming">Upcoming</a>
+          <a href="#about">About Us</a>
+          <a href="#signup">Sign Up</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+          <span>© <span id="year">2026</span> BlueBolt Gear</span>
+          <span class="footer__note">Blue + Yellow aesthetics • Banners • Scrolling promos • CTA buttons</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
